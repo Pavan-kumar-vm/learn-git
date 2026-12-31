@@ -1,6 +1,6 @@
 # learn-git
 to learn the git
 
-```javascript```
+```javascript
 console.log("hello world")
-```javascript```
+```
